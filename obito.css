@@ -1,0 +1,35 @@
+ body { margin:0; font-family: Arial, sans-serif; background:#111; color:#fff; display:flex; align-items:center; justify-content:center; height:100vh; }
+    .card { position:relative; width:360px; max-width:90vw; }
+    .card img { width:100%; height:auto; display:block; border-radius:6px; }
+
+    /* চোখের উপর রাখা বাটন — percentage ব্যাবহার করলে responsive হয় */
+    .eye-btn {
+      position:absolute;
+      /* % মান ছবি অনুযায়ী সামঞ্জস্য করো — নিচের মান সমন্বয় করে চোখের উপর আনো */
+      left: 87%;
+      top: 42%;
+      transform: translate(-50%,-50%);
+      background: rgba(255,255,255,0.08);
+      border: 2px solid rgba(255,255,255,0.12);
+      width:48px; height:48px; border-radius:50%;
+      display:flex; align-items:center; justify-content:center;
+      cursor:pointer;
+      transition: transform .12s, background .12s;
+      backdrop-filter: blur(3px);
+    }
+    .eye-btn:hover { transform: translate(-50%,-50%) scale(1.08); background: rgba(255,255,255,0.12); }
+
+    /* simple modal */
+    .modal-back { position:fixed; inset:0; background:rgba(0,0,0,0.6); display:none; align-items:center; justify-content:center; z-index:50; }
+    .modal { background:#1b1b1b; padding:18px; border-radius:8px; width:320px; max-width:90%; box-shadow:0 8px 30px rgba(0,0,0,0.6); }
+    .modal h3 { margin:0 0 10px 0; font-size:18px; }
+    .modal input { width:100%; padding:8px 10px; margin:8px 0; border-radius:6px; border:1px solid #333; background:#0f0f0f; color:#fff; }
+    .row { display:flex; gap:8px; justify-content:flex-end; margin-top:10px; }
+    .btn { padding:8px 12px; border-radius:6px; cursor:pointer; border:none; }
+    .btn.primary { background:#e74c3c; color:white; }
+    .btn.ghost { background:transparent; color:#ddd; border:1px solid #333; }
+
+    /* small-screen tweak if needed */
+    @media (max-width:420px) {
+      .eye-btn { width:42px; height:42px; left:66%; top:23%; }
+    }

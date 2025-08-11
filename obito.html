@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Image click → Login</title>
+   <link rel="stylesheet" href="C:\Users\YC-BOYS\Desktop\obito\obito.css">
+</head>
+<body>
+  <div class="card">
+    <div class="ab"><i><p>"When the shadows take away all your light, only then will you realize who you are truly fighting for."</p></i></div> 
+    <!-- ছবির পথ নিজের ছবির নাম/পাথ দিয়ে বদলো -->
+    <img src="WhatsApp Image 2025-08-11 at 09.33.08_66c491d9.jpg" alt="masked eye image">
+    
+    <!-- চোখের উপর বাটন (তুমি চাইলে আইকন/ছবি বদলে নিতে পারো) -->
+    <div class="eye-btn" id="eyeBtn" title="Click to login">
+      <!-- simple eye icon (SVG) -->
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"></path>
+        <circle cx="12" cy="12" r="3"></circle>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Modal for login -->
+  <div class="modal-back" id="modalBack">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h3>Login</h3>
+      <input id="username" placeholder="Username or email" />
+      <input id="password" type="password" placeholder="Password" />
+      <div class="row">
+        <button class="btn ghost" id="cancelBtn">Cancel</button>
+        <button class="btn primary" id="loginBtn">Login</button>
+      </div>
+    </div>
+  </div>
+  <script src="C:\Users\YC-BOYS\Desktop\obito\obito.js"></script>
+</body>
+</html>
